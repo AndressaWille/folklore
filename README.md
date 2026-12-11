@@ -7,7 +7,7 @@
 <br clear="left">
 
 Detection, cross-filter matching and photometry of star-forming clumps in
-multi-filter photometric data cubes (JWST, HST, ...).
+multi-filter photometric data cubes.
 
 ## Installation
 
