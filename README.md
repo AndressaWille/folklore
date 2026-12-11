@@ -42,9 +42,6 @@ FITS data cubes with shape `(n_filters, ny, nx)`, a celestial WCS and one
 If you use FOLKLORE in your research, please cite it through its Zenodo
 record: [doi:10.5281/zenodo.23407081](https://doi.org/10.5281/zenodo.23407081).
 
-This DOI always points to the latest version; the Zenodo page also lists
-a DOI for each individual version.
-
 ## Contact
 
 Open an issue or write to andressaw2@gmail.com.
